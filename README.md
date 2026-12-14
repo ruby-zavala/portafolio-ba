@@ -21,7 +21,7 @@ Mi visión integral me permite analizar procesos, descubrir oportunidades de pro
 | # | Caso | Industria | Qué demuestra |
 |---|------|-----------|---------------|
 | 01 | [Reducción del abandono en el registro de socios](caso-01-registro-asistido-app.md) | Club vacacional | Discovery con datos, priorización, historias de usuario |
-| 02 | [Producto integral de venta de servicios turísticos, de cero a lanzamiento](caso-02-crm-venta-servicios-turisticos.md) | Turismo / servicios en destino | Discovery multi-área, backlog de MVP, métricas de producto |
+| 02 | [Producto integral de venta de servicios turísticos, de cero a lanzamiento](caso-02-venta-servicios-turisticos.md) | Turismo / servicios en destino | Discovery multi-área, backlog de MVP, métricas de producto |
 | 03 | [Autogestión de reservas hoteleras y operación del Contact Center](caso-03-autogestion-reservas.md) | Hospitalidad / club vacacional | Visión de producto, integraciones, automatizaciones |
 
 ## Metodología
